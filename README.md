@@ -101,7 +101,7 @@ php artisan api-key:issue "Website form"
 
 | Email | Role |
 | --- | --- |
-| abdallahel7asany@gmail.com | Admin |
+| admin@example.test | Admin |
 | mona@example.com | Sales manager |
 | sara@example.com, omar@example.com, nour@example.com, youssef@example.com | Sales reps |
 | hala@example.com | Sales rep, on leave |

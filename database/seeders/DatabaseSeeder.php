@@ -33,7 +33,7 @@ class DatabaseSeeder extends Seeder
             Settings::DEFAULT_MONTHLY_CAP => 200,
         ]);
 
-        $admin = $this->user('Abdallah Elhasany', 'abdallahel7asany@gmail.com', UserRole::Admin, null, null);
+        $admin = $this->user('Abdallah Elhasany', 'admin@example.test', UserRole::Admin, null, null);
         $this->user('Mona Saleh', 'mona@example.com', UserRole::Manager, null, null);
 
         $sara = $this->user('Sara Hassan', 'sara@example.com', UserRole::Rep, 6, 80);
