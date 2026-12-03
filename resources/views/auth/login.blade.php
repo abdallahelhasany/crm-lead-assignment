@@ -42,6 +42,7 @@
             <button type="submit" class="btn btn-primary btn-block">Sign in</button>
         </form>
     </div>
+    <p class="meta" style="text-align:center;margin:16px 0 0">Demo accounts: abdallahel7asany@gmail.com (admin), mona@example.com (manager), sara@example.com (rep). Password: <span style="font-family:ui-monospace,monospace">password</span></p>
     <p class="auth-credit">Abdallah Elhasany | عبدالله الحسني</p>
 </main>
 </body>
